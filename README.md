@@ -13,6 +13,7 @@ I’m a BCA student and developer from Bihar, India. I enjoy turning ideas into 
 
 | Project | Description | Tech |
 | --- | --- | --- |
+| [Baatchit](https://baatchit-bipin.vercel.app) | A Browser based messaging or calling app like whatsapp without heavy backends | TypeScript|
 | [Tip-tap](https://github.com/BipinDev404/Tip-tap) | A minimalist typing-practice web app | TypeScript |
 | [Banter](https://github.com/BipinDev404/Banter) | A short-term chat facility | TypeScript |
 | [foto](https://github.com/BipinDev404/foto) | A photo-gallery web app | TypeScript |
